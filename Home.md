@@ -7,6 +7,10 @@
 
 [One dark](https://github.com/atom/one-dark-syntax) theme for JetBrains IDEs
 
+## Thanks
+
+Thanks to [Egor Yurtaev](https://github.com/yurtaev) who created the repository this project was based on.
+
 [1]: https://img.shields.io/travis/com/markypython/jetbrains-one-dark-theme.svg
 [2]: https://travis-ci.com/markypython/jetbrains-one-dark-theme "Build status"
 [3]: https://img.shields.io/github/tag/markypython/jetbrains-one-dark-theme.svg
