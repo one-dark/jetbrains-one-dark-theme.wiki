@@ -1,6 +1,6 @@
-# JetBrains One dark theme
+## JetBrains One dark theme
 
-[One dark](https://github.com/atom/one-dark-syntax) theme for JetBrains IDEs
+[One dark](https://github.com/atom/one-dark-syntax) theme for JetBrains IDEs. This theme includes normal and italic variations.
 
 ## Thanks
 
