@@ -8,6 +8,8 @@ To build the plugin, run `./gradlew build`. If using IntelliJ, sync the Gradle p
 
 ## Publishing
 
+This plugin uses Travis CI for publishing builds, so the following instructions are included only for reference purposes for the future if the build process requires change.
+
 - Create a personal access token
   - Login to [JetBrains Hub](https://hub.jetbrains.com)
   - Go to your user profile
