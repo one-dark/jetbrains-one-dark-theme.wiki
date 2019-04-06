@@ -15,3 +15,5 @@ To install the plugin manually, use the following steps.
 1. Select the JAR file you downloaded
 1. When prompted, restart your IDE
 1. Go to `Preferences | Editor | Colors & Fonts` and select one of the new color themes
+
+[4]: https://github.com/markypython/jetbrains-one-dark-theme/releases/latest "Latest release"
