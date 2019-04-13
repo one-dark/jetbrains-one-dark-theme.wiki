@@ -1,10 +1,10 @@
-## Normal theme
+## Default
 
-![Normal theme][1]
+![Default][default]
 
-## Italic theme
+## Italic variant
 
-![Italic theme][2]
+![Italic variant][italic]
 
-[1]: https://github.com/markypython/jetbrains-one-dark-theme/raw/master/docs/screenshots/java.png
-[2]: https://github.com/markypython/jetbrains-one-dark-theme/raw/master/docs/screenshots/java-italic.png
+[default]: https://github.com/markypython/jetbrains-one-dark-theme/raw/master/docs/screenshots/java.png
+[italic]: https://github.com/markypython/jetbrains-one-dark-theme/raw/master/docs/screenshots/java-italic.png
