@@ -34,4 +34,4 @@ _Code style was chosen as it some of the different inputs and buttons in the IDE
 [highlight-context-menu]: https://github.com/markypython/jetbrains-one-dark-theme/raw/master/docs/screenshots/highlight-context-menu.png
 [actions]: https://github.com/markypython/jetbrains-one-dark-theme/raw/master/docs/screenshots/actions.png
 [plugins]: https://github.com/markypython/jetbrains-one-dark-theme/raw/master/docs/screenshots/plugins.png
-[settings-example]: https://github.com/markypython/jetbrains-one-dark-theme/raw/master/docs/screenshots/settings-example.png
+[settings-example]: https://github.com/markypython/jetbrains-one-dark-theme/raw/master/docs/screenshots/preferences.png
