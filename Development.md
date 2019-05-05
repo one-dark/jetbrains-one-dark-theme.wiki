@@ -12,18 +12,13 @@ The JSON files were added as part of version 2 of this plugin when IntelliJ adde
 
 This theme aims to create a color scheme that is as consistent as possible across languages.  As such, this theme uses colors from the following color palette for as many scopes as applicable.
 
-| Name             | Value   | Preview          |
-|------------------|---------|------------------|
-| **chalky**       | #e5c07b | ![chalky]        |
-| **coral**        | #e06c75 | ![coral]         |
-| **dark**         | #5c6370 | ![dark]          |
-| **error**        | #f44747 | ![error]         |
-| **fountainBlue** | #56b6c2 | ![fountain-blue] |
-| **green**      | #98c379 | ![green]       |
-| **lightWhite** | #abb2bf | ![light-white] |
-| **malibu**     | #61afef | ![malibu]      |
-| **purple**     | #c678dd | ![purple]      |
-| **whiskey**    | #d19a66 | ![whiskey]     |
+| Name             | Value   | Preview          | Name           | Value   | Preview        |
+|------------------|---------|------------------|----------------|---------|----------------|
+| **chalky**       | #e5c07b | ![chalky]        | **green**      | #98c379 | ![green]       |
+| **coral**        | #e06c75 | ![coral]         | **lightWhite** | #abb2bf | ![light-white] |
+| **dark**         | #5c6370 | ![dark]          | **malibu**     | #61afef | ![malibu]      |
+| **error**        | #f44747 | ![error]         | **purple**     | #c678dd | ![purple]      |
+| **fountainBlue** | #56b6c2 | ![fountain-blue] | **whiskey**    | #d19a66 | ![whiskey]     |
 
 ## Building the plugin
 
