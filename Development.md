@@ -8,6 +8,24 @@ The color scheme source files are stored in the `scripts/config` directory. To b
 
 The JSON files were added as part of version 2 of this plugin when IntelliJ added support for [custom UI themes][custom-ui-themes]. Because IntelliJ includes the ability to preview a UI theme within the editor, these JSON files are not constructed using the same process as the XML color scheme files. Instead, the complete UI theme is contained in `src/main/resources/themes/one_dark.theme.json` and is used when creating the italic version which contains the same properties, but with a different name and editor color scheme.
 
+## Color palette
+
+This theme aims to create a color scheme that is as consistent as possible across languages.  As such, this theme uses colors from the following color palette for as many scopes as applicable.
+
+| Name           | Value   |
+|----------------|---------|
+| `chalky`       | #e5c07b |
+| `coral`        | #e06c75 |
+| `dark`         | #5c6370 |
+| `error`        | #f44747 |
+| `fountainBlue` | #56b6c2 |
+| `green`        | #98c379 |
+| `invalid`      | #ffffff |
+| `lightWhite`   | #abb2bf |
+| `malibu`       | #61afef |
+| `purple`       | #c678dd |
+| `whiskey`      | #d19a66 |
+
 ## Building the plugin
 
 To build the plugin, run `./gradlew build`. If using IntelliJ, sync the Gradle project and run the **Build** task.
