@@ -12,19 +12,13 @@ The JSON files were added as part of version 2 of this plugin when IntelliJ adde
 
 This theme aims to create a color scheme that is as consistent as possible across languages.  As such, this theme uses colors from the following color palette for as many scopes as applicable.
 
-| Name           | Value   |
-|----------------|---------|
-| `chalky`       | #e5c07b |
-| `coral`        | #e06c75 |
-| `dark`         | #5c6370 |
-| `error`        | #f44747 |
-| `fountainBlue` | #56b6c2 |
-| `green`        | #98c379 |
-| `invalid`      | #ffffff |
-| `lightWhite`   | #abb2bf |
-| `malibu`       | #61afef |
-| `purple`       | #c678dd |
-| `whiskey`      | #d19a66 |
+| Name             | Value   | Preview          | | Name           | Value   | Preview        |
+|------------------|---------|------------------|-|----------------|---------|----------------|
+| **chalky**       | #e5c07b | ![chalky]        | | **green**      | #98c379 | ![green]       |
+| **coral**        | #e06c75 | ![coral]         | | **lightWhite** | #abb2bf | ![light-white] |
+| **dark**         | #5c6370 | ![dark]          | | **malibu**     | #61afef | ![malibu]      |
+| **error**        | #f44747 | ![error]         | | **purple**     | #c678dd | ![purple]      |
+| **fountainBlue** | #56b6c2 | ![fountain-blue] | | **whiskey**    | #d19a66 | ![whiskey]     |
 
 ## Building the plugin
 
@@ -35,3 +29,14 @@ To build the plugin, run `./gradlew build`. If using IntelliJ, sync the Gradle p
 To test the plugin, run `./gradlew runIde` to build and launch the plugin in a fresh instance of IntelliJ. If using IntelliJ, run the **Run IDE** task. All plugins will be disabled and settings will be the default settings for a new installation. When first running this task, you will need to change the appearance to Darcula to enable the one dark themes in the color schemes. Select whichever scheme you wish to test, and save the settings.
 
 [custom-ui-themes]: https://blog.jetbrains.com/idea/2019/03/brighten-up-your-day-add-color-to-intellij-idea "Custom UI themes"
+[chalky]: https://raw.githubusercontent.com/markypython/jetbrains-one-dark-theme/master/docs/colors/chalky.jpg
+[coral]: https://raw.githubusercontent.com/markypython/jetbrains-one-dark-theme/master/docs/colors/coral.jpg
+[dark]: https://raw.githubusercontent.com/markypython/jetbrains-one-dark-theme/master/docs/colors/dark.jpg
+[error]: https://raw.githubusercontent.com/markypython/jetbrains-one-dark-theme/master/docs/colors/error.jpg
+[fountain-blue]: https://raw.githubusercontent.com/markypython/jetbrains-one-dark-theme/master/docs/colors/fountain-blue.jpg
+[green]: https://raw.githubusercontent.com/markypython/jetbrains-one-dark-theme/master/docs/colors/green.jpg
+[invalid]: https://raw.githubusercontent.com/markypython/jetbrains-one-dark-theme/master/docs/colors/invalid.jpg
+[light-white]: https://raw.githubusercontent.com/markypython/jetbrains-one-dark-theme/master/docs/colors/light-white.jpg
+[malibu]: https://raw.githubusercontent.com/markypython/jetbrains-one-dark-theme/master/docs/colors/malibu.jpg
+[purple]: https://raw.githubusercontent.com/markypython/jetbrains-one-dark-theme/master/docs/colors/purple.jpg
+[whiskey]: https://raw.githubusercontent.com/markypython/jetbrains-one-dark-theme/master/docs/colors/whiskey.jpg
